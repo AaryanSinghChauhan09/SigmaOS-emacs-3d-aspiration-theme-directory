@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-aspiration-theme-directory Component Wiki
 
-GitHub description is a placeholder; component scope remains unclassified
+Emacs 3D aspiration theme directory
 
 ## Component contract
 

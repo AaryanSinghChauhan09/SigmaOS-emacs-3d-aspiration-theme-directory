@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-aspiration-theme-directory Component Wiki
 
-Emacs 3D aspiration theme directory
+Emacs 3D aspiration theme directory — asset-registry scaffold; theme content implementation pending
 
 ## Component contract
 

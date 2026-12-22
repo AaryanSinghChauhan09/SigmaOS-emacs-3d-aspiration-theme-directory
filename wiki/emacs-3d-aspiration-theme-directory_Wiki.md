@@ -4,7 +4,7 @@ Emacs 3D aspiration theme directory
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-aspiration-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
